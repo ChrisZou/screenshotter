@@ -1,0 +1,25 @@
+# 忽略文件
+.git
+.gitignore
+README.md
+
+# 忽略数据和日志
+data/
+*.db
+*.log
+
+# 忽略 IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 忽略构建产物
+main
+screenshot-server
+
+# 忽略 Docker 文件
+Dockerfile
+docker-compose.yml
+.dockerignore

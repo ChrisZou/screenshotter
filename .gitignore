@@ -1,0 +1,18 @@
+# Claude
+.claude_last_prompt
+
+# macOS app
+macos_app/.build/
+macos_app/dist/
+*.dmg
+
+# Go server
+screenshot-server/data/
+screenshot-server/screenshot-server
+
+# Environment & secrets
+.env
+.env.*
+
+# OS
+.DS_Store
